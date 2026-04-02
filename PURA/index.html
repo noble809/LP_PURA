@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── PRIMARY META ── -->
+  <title>PURA — Boissons Botaniques Pétillantes | Sans alcool · Made in IDF</title>
+  <meta name="description" content="PURA, c'est la boisson botanique pétillante sans alcool pensée pour les 18-30 ans. 100% naturel, vegan, éco-responsable. 3 saveurs : Rose & Hibiscus, Yuzu & Gingembre, Menthe & Concombre.">
+  <meta name="keywords" content="boisson sans alcool, nolo, botanique, vegan, pétillant, PURA, Île-de-France, wellness, sober curious, dry january">
+  <meta name="author" content="Kwame Larbi">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a1a2e">
+
+  <!-- ── OPEN GRAPH (Facebook, LinkedIn, WhatsApp) ── -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PURA — Boissons Botaniques Pétillantes">
+  <meta property="og:description" content="Vis tout. Sans alcool, sans compromis. Découvrez PURA, la boisson botanique pétillante premium made in Île-de-France.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:url" content="https://pura-drinks.fr">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="PURA">
+
+  <!-- ── TWITTER CARD ── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PURA — Boissons Botaniques Pétillantes">
+  <meta name="twitter:description" content="Vis tout. Sans alcool, sans compromis. 3 saveurs botaniques, 100% naturel, made in IDF.">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <!-- ── FAVICON ── -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <!-- ── FONTS ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- ── STYLES ── -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Skip to main content (accessibility) -->
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<!-- Floating bubbles background -->
+<div class="bubbles-container" id="bubbles" aria-hidden="true"></div>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Navigation principale">
+  <div class="nav-logo" aria-label="PURA accueil">PURA</div>
+  <ul class="nav-links" role="list">
+    <li><a href="#produits">Nos saveurs</a></li>
+    <li><a href="#valeurs">Nos valeurs</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta desktop-only" aria-label="Commander PURA">Commander</button>
+  <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menu mobile" aria-modal="true">
+  <ul role="list">
+    <li><a href="#produits" onclick="closeMobileMenu()">Nos saveurs</a></li>
+    <li><a href="#valeurs" onclick="closeMobileMenu()">Nos valeurs</a></li>
+    <li><a href="#avis" onclick="closeMobileMenu()">Avis</a></li>
+    <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn-primary" onclick="closeMobileMenu()">Commander</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="main-content" aria-label="Section principale PURA">
+
+  <!-- Hero background image — drop your image in assets/hero-bg.jpg -->
+  <div class="hero-bg-image" aria-hidden="true">
+    <img
+      src="assets/rose & Hibiscus.png"
+      alt=""
+      class="hero-bg-img"
+      onerror="this.parentElement.classList.add('no-img');"
+    >
+    <div class="hero-bg-overlay"></div>
+  </div>
+
+  <!-- Video background (shown over image if available) -->
+  <div class="hero-video-wrap" id="hero-video-wrap" aria-hidden="true">
+    <video id="hero-video" class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg" aria-hidden="true">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-video-overlay"></div>
+  </div>
+
+  <!-- Orbs fallback (when no image or video) -->
+  <div class="hero-bg-orbs" id="hero-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge" role="text">Nolo · 100% Naturel · Made in IDF</div>
+    <h1 class="hero-title">
+      <span class="gradient">VIS</span><br>
+      <span class="gradient">TOUT.</span>
+    </h1>
+    <p class="hero-subtitle">Boissons botaniques pétillantes</p>
+    <p class="hero-desc">Des boissons conçues pour ceux qui veulent profiter de chaque moment. Sans alcool, sans compromis. Juste du plaisir pur.</p>
+    <div class="hero-buttons">
+      <a href="#produits" class="btn-primary" aria-label="Découvrir la gamme PURA">Découvrir la gamme</a>
+      <a href="#valeurs" class="btn-ghost" aria-label="En savoir plus sur notre histoire">Notre histoire</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip reveal" role="region" aria-label="Chiffres clés PURA">
+  <div class="stat-item">
+    <div class="stat-num" aria-label="3 saveurs botaniques">3</div>
+    <div class="stat-label">Saveurs botaniques</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" aria-label="Zéro pour cent d'alcool">0%</div>
+    <div class="stat-label">Alcool</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" aria-label="100% vegan et naturel">100%</div>
+    <div class="stat-label">Vegan & naturel</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" aria-label="Sourcing local en Île-de-France">IDF</div>
+    <div class="stat-label">Sourcing local</div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products" id="produits" aria-label="Notre gamme de produits">
+  <div class="section-header reveal">
+    <span class="section-tag">Notre gamme</span>
+    <h2 class="section-title">Trois saveurs,<br><em>une promesse</em></h2>
+  </div>
+  <div class="products-grid reveal">
+    <article class="product-card card-rose" tabindex="0" aria-label="Rose et Hibiscus, floral et doux">
+      <div class="product-img-wrap">
+        <img src="assets/rose & Hibiscus.png" alt="Canette PURA Rose et Hibiscus avec fleurs" class="product-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="product-can can-rose" style="display:none;" aria-hidden="true"><span>PURA</span><span style="font-size:8px;opacity:0.8;">ROSE</span></div>
+      </div>
+      <h3 class="product-name">Rose & Hibiscus</h3>
+      <p class="product-desc">Doux et floral, parfait pour vos soirées estivales. Notes de rose et d'hibiscus sauvage.</p>
+      <span class="product-badge badge-rose">🌸 Floral · Doux</span>
+    </article>
+    <article class="product-card card-yuzu" tabindex="0" aria-label="Yuzu et Gingembre, tonique et vif">
+      <div class="product-img-wrap">
+        <img src="assets/ginger.png" alt="Canette PURA Yuzu et Gingembre avec agrumes" class="product-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="product-can can-yuzu" style="display:none;" aria-hidden="true"><span>PURA</span><span style="font-size:8px;opacity:0.8;">YUZU</span></div>
+      </div>
+      <h3 class="product-name">Yuzu & Gingembre</h3>
+      <p class="product-desc">Vif et tonique, pour une énergie naturelle. L'alliance parfaite du yuzu japonais et du gingembre frais.</p>
+      <span class="product-badge badge-yuzu">🍋 Tonique · Vif</span>
+    </article>
+    <article class="product-card card-mint" tabindex="0" aria-label="Menthe et Concombre, frais et signature">
+      <div class="product-img-wrap">
+        <img src="assets/cucumber.png" alt="Canette PURA Menthe et Concombre avec feuilles de menthe" class="product-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="product-can can-mint" style="display:none;" aria-hidden="true"><span>PURA</span><span style="font-size:8px;opacity:0.8;">MINT</span></div>
+      </div>
+      <h3 class="product-name">Menthe & Concombre</h3>
+      <p class="product-desc">Frais et épuré, le choix signature de la gamme. Un équilibre parfait entre fraîcheur et légèreté.</p>
+      <span class="product-badge badge-mint-b">🌿 Frais · Signature</span>
+    </article>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values" id="valeurs" aria-label="Nos engagements et valeurs">
+  <div class="section-header reveal">
+    <span class="section-tag">Nos engagements</span>
+    <h2 class="section-title">Créé avec <em>intention</em></h2>
+  </div>
+  <div class="values-grid reveal">
+    <div class="value-card" tabindex="0">
+      <div class="value-icon icon-mint" aria-hidden="true">🌿</div>
+      <h3 class="value-title">100% Naturel</h3>
+      <p class="value-desc">Uniquement des ingrédients naturels. Zéro édulcorant artificiel, zéro additif chimique.</p>
+    </div>
+    <div class="value-card" tabindex="0">
+      <div class="value-icon icon-violet" aria-hidden="true">♻️</div>
+      <h3 class="value-title">Éco-responsable</h3>
+      <p class="value-desc">Bouteilles en verre recyclable, fournisseurs locaux en Île-de-France, chaîne courte.</p>
+    </div>
+    <div class="value-card" tabindex="0">
+      <div class="value-icon icon-rose" aria-hidden="true">🫧</div>
+      <h3 class="value-title">Sans alcool</h3>
+      <p class="value-desc">Le plaisir de trinquer sans les effets de l'alcool. Pour vivre chaque moment pleinement.</p>
+    </div>
+    <div class="value-card" tabindex="0">
+      <div class="value-icon icon-cream" aria-hidden="true">🌱</div>
+      <h3 class="value-title">100% Vegan</h3>
+      <p class="value-desc">Aucun produit d'origine animale. Certifié vegan, respectueux des animaux et de la planète.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="avis" aria-label="Témoignages clients">
+  <div class="section-header reveal">
+    <span class="section-tag">Témoignages</span>
+    <h2 class="section-title">Ils ont <em>tout vécu</em></h2>
+  </div>
+  <div class="reviews-grid reveal" id="reviews-container" role="list">
+    <article class="review-card" role="listitem">
+      <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <p class="review-text">« PURA m'a réconciliée avec les soirées sans alcool. La saveur Rose & Hibiscus est absolument divine. »</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:rgba(180,127,255,0.2);color:var(--violet);" aria-hidden="true">SC</div>
+        <div><div class="review-name">Sofia C.</div><div class="review-city">Paris, 24 ans</div></div>
+      </div>
+    </article>
+    <article class="review-card" role="listitem">
+      <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <p class="review-text">« Enfin une boisson sans alcool qui a vraiment du caractère. Le Yuzu & Gingembre est incroyable après le sport. »</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:rgba(127,233,196,0.2);color:var(--mint);" aria-hidden="true">TM</div>
+        <div><div class="review-name">Thomas M.</div><div class="review-city">Lyon, 28 ans</div></div>
+      </div>
+    </article>
+    <article class="review-card" role="listitem">
+      <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <p class="review-text">« Le packaging est tellement beau que je l'ai posté sur mon feed. Et le goût est à la hauteur ! »</p>
+      <div class="review-author">
+        <div class="review-avatar" style="background:rgba(255,127,186,0.2);color:var(--rose);" aria-hidden="true">AL</div>
+        <div><div class="review-name">Amélie L.</div><div class="review-city">Bordeaux, 26 ans</div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- LEAVE A REVIEW -->
+<section class="leave-review" aria-label="Laisser un avis">
+  <div class="review-form-inner reveal">
+    <span class="section-tag">Votre avis</span>
+    <h2 class="section-title" style="margin-bottom:0.5rem;">Laissez un <em>avis</em></h2>
+    <p style="color:rgba(255,245,228,0.5);font-size:0.9rem;margin-bottom:2rem;">Partagez votre expérience PURA avec la communauté.</p>
+    <form id="review-form" novalidate aria-label="Formulaire d'avis client">
+      <div class="form-grid" style="margin-bottom:1.2rem;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" for="review-prenom">Prénom</label>
+          <input type="text" id="review-prenom" name="prenom" class="form-input" placeholder="Sofia" required autocomplete="given-name" aria-required="true">
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" for="review-ville">Ville</label>
+          <input type="text" id="review-ville" name="ville" class="form-input" placeholder="Paris" autocomplete="address-level2">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" id="star-label">Note</label>
+        <div class="star-rating" role="radiogroup" aria-labelledby="star-label">
+          <span class="star" role="radio" aria-label="1 étoile" tabindex="0">★</span>
+          <span class="star" role="radio" aria-label="2 étoiles" tabindex="0">★</span>
+          <span class="star" role="radio" aria-label="3 étoiles" tabindex="0">★</span>
+          <span class="star" role="radio" aria-label="4 étoiles" tabindex="0">★</span>
+          <span class="star" role="radio" aria-label="5 étoiles" tabindex="0">★</span>
+        </div>
+        <input type="hidden" id="note-value" name="note" value="">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="review-avis">Votre avis</label>
+        <textarea id="review-avis" name="avis" class="form-textarea" placeholder="Partagez votre expérience..." required aria-required="true"></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;">Publier mon avis</button>
+      <div id="review-success" class="form-success" role="alert" aria-live="polite">✓ Merci pour votre avis ! Il sera affiché très bientôt.</div>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-label="Formulaire de contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <span class="section-tag">Nous contacter</span>
+      <h2 class="section-title" style="margin-bottom:0.5rem;">Prêt à <em>commander ?</em></h2>
+      <p style="color:rgba(255,245,228,0.5);font-size:0.9rem;margin-bottom:2.5rem;">Laissez-nous un message et nous vous répondrons dans les 24h.</p>
+    </div>
+    <form id="contact-form" class="reveal" novalidate aria-label="Formulaire de contact PURA">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label" for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" class="form-input" placeholder="Sofia" required autocomplete="given-name" aria-required="true">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" class="form-input" placeholder="Chevalier" required autocomplete="family-name" aria-required="true">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email</label>
+        <input type="email" id="email" name="email" class="form-input" placeholder="sofia@example.com" required autocomplete="email" aria-required="true">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="saveur">Saveur préférée</label>
+        <select id="saveur" name="saveur" class="form-input form-select" style="cursor:pointer;">
+          <option value="">Choisir une saveur...</option>
+          <option value="rose">🌸 Rose & Hibiscus</option>
+          <option value="yuzu">🍋 Yuzu & Gingembre</option>
+          <option value="mint">🌿 Menthe & Concombre</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Message</label>
+        <textarea id="message" name="message" class="form-textarea" placeholder="Votre message..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;">Envoyer le message</button>
+      <div id="contact-success" class="form-success" role="alert" aria-live="polite">✓ Message envoyé ! Nous vous répondrons très bientôt.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-logo" aria-label="PURA">PURA</div>
+  <!-- <nav aria-label="Liens secondaires">
+    <ul class="footer-links" role="list">
+      <li><a href="#produits">Saveurs</a></li>
+      <li><a href="#valeurs">Valeurs</a></li>
+      <li><a href="#avis">Avis</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul> -->
+  </nav>
+  <p class="footer-copy">© 2025 PURA · Boissons botaniques pétillantes · Made in Île-de-France</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
